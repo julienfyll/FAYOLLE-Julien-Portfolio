@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #09090b;
+  --bg-elevated: #111114;
+  --bg-subtle: #18181b;
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --text: #fafafa;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --accent: #3b82f6;
+  --accent-soft: rgba(59, 130, 246, 0.12);
+  --emerald: #10b981;
+  --emerald-soft: rgba(16, 185, 129, 0.12);
+  --amber: #f59e0b;
+  --amber-soft: rgba(245, 158, 11, 0.12);
+
+  /* Diagram tokens (dark) */
+  --diag-zone: #111115;
+  --diag-node: #18181d;
+  --diag-border: #2e2e36;
+  --diag-arrow: #71717a;
+  --diag-text: #f4f4f5;
+  --diag-muted: #a1a1aa;
+  --diag-accent: #60a5fa;
+  --diag-accent-soft: rgba(59, 130, 246, 0.13);
+  --diag-emerald: #34d399;
+  --diag-emerald-soft: rgba(16, 185, 129, 0.13);
+  --diag-amber: #fbbf24;
+  --diag-amber-soft: rgba(245, 158, 11, 0.13);
+}
+
+html.light {
+  --bg: #fafafa;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #f4f4f5;
+  --border: rgba(9, 9, 11, 0.09);
+  --border-strong: rgba(9, 9, 11, 0.16);
+  --text: #09090b;
+  --text-secondary: #3f3f46;
+  --text-muted: #71717a;
+  --accent: #2563eb;
+  --accent-soft: rgba(37, 99, 235, 0.09);
+  --emerald: #059669;
+  --emerald-soft: rgba(5, 150, 105, 0.1);
+  --amber: #d97706;
+  --amber-soft: rgba(217, 119, 6, 0.1);
+
+  /* Diagram tokens (light) */
+  --diag-zone: #f4f4f5;
+  --diag-node: #ffffff;
+  --diag-border: #d4d4d8;
+  --diag-arrow: #71717a;
+  --diag-text: #09090b;
+  --diag-muted: #52525b;
+  --diag-accent: #2563eb;
+  --diag-accent-soft: rgba(37, 99, 235, 0.08);
+  --diag-emerald: #059669;
+  --diag-emerald-soft: rgba(5, 150, 105, 0.09);
+  --diag-amber: #d97706;
+  --diag-amber-soft: rgba(217, 119, 6, 0.1);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.bg-grid-subtle {
+  background-image: linear-gradient(to right, var(--border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
